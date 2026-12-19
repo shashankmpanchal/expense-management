@@ -1,0 +1,24 @@
+# Render Blueprint: deploys the backend API as a free web service.
+# Render dashboard -> New -> Blueprint -> pick this repository.
+services:
+  - type: web
+    runtime: node
+    name: expense-management-api
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: MONGODB_URI
+        sync: false # you are asked for this when the Blueprint is created (MongoDB Atlas connection string)
+      - key: CLIENT_URL
+        sync: false # you are asked for this too: your frontend URL (can be updated later)
+      - key: JWT_SECRET
+        generateValue: true # Render generates a long random secret
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
