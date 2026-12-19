@@ -5,8 +5,8 @@
   "description": "Expense Management REST API (Express + MongoDB/Mongoose)",
   "main": "src/server.js",
   "scripts": {
-    "dev": "nodemon --watch src/server.js",
-    "start": "nodemon src/server.js"
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
