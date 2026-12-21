@@ -24,7 +24,7 @@ Create an **empty** repository on GitHub (New repository, do not add a README or
 
 ```bash
 git remote add origin https://github.com/<your-username>/expense-management.git
-git push -u origin main
+git push -u origin master
 ```
 
 - A **private** repository works fine: Render and Vercel can both read private repos after you authorise them.

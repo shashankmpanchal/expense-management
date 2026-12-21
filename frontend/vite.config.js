@@ -7,7 +7,10 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      '/api': 'http://localhost:5000',
+      '/api': 'https://expense-management-8pfb.onrender.com',
     },
   },
 });
+
+
+//https://expense-management-8pfb.onrender.com/
