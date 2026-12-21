@@ -1,0 +1,18 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# secrets: never commit these (the *.example files are safe and are committed)
+.env
+.env.local
+.env.*.local
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# editor folders
+.vscode/
+.idea/
