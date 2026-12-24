@@ -1,10 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// VITE_BASE is only needed for GitHub Pages project sites, where the app lives under /<repo-name>/.
 // Everywhere else (local, Render, Vercel, Netlify) it stays "/".
 export default defineConfig({
-  base: process.env.VITE_BASE || '/',
+  base: import.meta.env.VITE_API_URL || '/',
   plugins: [react()],
   server: {
     port: 5173,
